@@ -1,0 +1,6 @@
+{
+  "name": "KiranaFlow",
+  "description": "Google Rating Fix and WhatsApp Review and Reminder systems for Indian and South Asian grocery stores in the United States.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
